@@ -11,8 +11,8 @@ const badgeVariants = cva(
       variant: {
         default: "bg-primary text-primary-foreground [a]:hover:bg-primary/80",
         secondary:
-          "bg-primary-tint text-[#1D4ED8] dark:text-[#93C5FD] [a]:hover:bg-primary-tint-strong",
-        blue: "bg-primary-tint text-[#1D4ED8] dark:text-[#93C5FD]",
+          "bg-primary-tint text-[#0A6357] dark:text-[#93C5FD] [a]:hover:bg-primary-tint-strong",
+        blue: "bg-primary-tint text-[#0A6357] dark:text-[#93C5FD]",
         green: "bg-success-tint text-[#047857] dark:text-[#6EE7B7]",
         amber: "bg-warning-tint text-[#B45309] dark:text-[#FCD34D]",
         purple: "bg-purple-tint text-[#6D28D9] dark:text-[#C4B5FD]",
