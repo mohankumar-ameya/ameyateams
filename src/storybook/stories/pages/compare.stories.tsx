@@ -24,6 +24,6 @@ export const Hub: Story = {
 }
 
 export const Detail: Story = {
-  loaders: [async () => ({ page: await CompareDetailPage({ params: Promise.resolve({ slug: COMPARE_PAGES[0]!.slug }) }) })],
+  loaders: [async () => ({ page: await CompareDetailPage() })],
   render: (_, context) => context.loaded.page,
 }
