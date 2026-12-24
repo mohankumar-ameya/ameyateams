@@ -79,9 +79,9 @@ bucket_name = "alook-bug-reports"
 binding = "WS_DO_WORKER"
 service = "alook-ws-do"
 
-# [[services]]
-# binding = "EMAIL_WORKER"
-# service = "alook-email-worker"
+[[services]]
+binding = "EMAIL_WORKER"
+service = "alook-email-worker"
 
 # [[services]]
 # binding = "BLOG_WORKER"

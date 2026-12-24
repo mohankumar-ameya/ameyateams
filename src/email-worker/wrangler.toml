@@ -5,6 +5,9 @@ compatibility_flags = ["nodejs_compat"]
 workers_dev = false
 preview_urls = false
 
+[vars]
+ALOOK_DOMAIN = "cojoin.app"
+
 [observability]
 enabled = true
 head_sampling_rate = 1
@@ -28,6 +31,7 @@ inspector_port = 9231
 
 [[send_email]]
 name = "SEND_EMAIL"
+remote = true
 
 [[durable_objects.bindings]]
 name = "IMAP_POLLER"
