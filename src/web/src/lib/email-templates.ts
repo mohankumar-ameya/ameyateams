@@ -6,19 +6,19 @@ export type OtpType =
   | "account-deletion"
 
 const subjectByType: Record<OtpType, string> = {
-  "sign-in": "Your AmeyaTeams sign-in code",
-  "email-verification": "Verify your AmeyaTeams email",
-  "forget-password": "Reset your AmeyaTeams password",
+  "sign-in": "Your cojoin.app sign-in code",
+  "email-verification": "Verify your cojoin.app email",
+  "forget-password": "Reset your cojoin.app password",
   "change-email": "Confirm your new email address",
-  "account-deletion": "Your AmeyaTeams account deletion code",
+  "account-deletion": "Your cojoin.app account deletion code",
 }
 
 const headingByType: Record<OtpType, string> = {
-  "sign-in": "Sign in to AmeyaTeams",
+  "sign-in": "Sign in to cojoin.app",
   "email-verification": "Verify your email",
   "forget-password": "Reset your password",
   "change-email": "Confirm email change",
-  "account-deletion": "Delete your AmeyaTeams account",
+  "account-deletion": "Delete your cojoin.app account",
 }
 
 const descriptionByType: Record<OtpType, string> = {
@@ -49,7 +49,7 @@ export function renderOtpEmail(otp: string, type: OtpType): string {
 <tr><td align="center">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:440px;background-color:#ffffff;border-radius:8px;padding:40px 36px;box-shadow:0 1px 3px rgba(0,0,0,0.06);">
 <tr><td>
-  <p style="margin:0 0 8px;font-size:14px;font-weight:600;color:#8c7e6f;letter-spacing:0.04em;text-transform:uppercase;">AmeyaTeams</p>
+  <p style="margin:0 0 8px;font-size:14px;font-weight:600;color:#8c7e6f;letter-spacing:0.02em;">cojoin.app</p>
   <h1 style="margin:0 0 12px;font-size:22px;font-weight:600;color:#2c2825;line-height:1.3;">${heading}</h1>
   <p style="margin:0 0 28px;font-size:15px;color:#6b6057;line-height:1.5;">${description}</p>
   <div style="background-color:#faf8f6;border:1px solid #ebe7e2;border-radius:6px;padding:20px;text-align:center;margin:0 0 28px;">

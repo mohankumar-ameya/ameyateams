@@ -58,7 +58,7 @@ export default function RootLayout({
             }}
           />
         ))}
-        <ThemeProvider attribute={["class", "data-tn-mode"]} defaultTheme="system" enableSystem>
+        <ThemeProvider attribute={["class", "data-tn-mode"]} defaultTheme="light" forcedTheme="light">
           <CSPProvider disableStyleElements>
             <ThemeColorSync />
             <TauriThemeSync />

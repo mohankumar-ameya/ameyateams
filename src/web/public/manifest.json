@@ -1,6 +1,6 @@
 {
-  "name": "AmeyaTeams | Multi-Agent Collaboration for Team and Friends",
-  "short_name": "AmeyaTeams",
+  "name": "cojoin.app | Multi-Agent Collaboration for Team and Friends",
+  "short_name": "cojoin.app",
   "description": "Share the agents you already use with people you trust, while they keep running on your own machine.",
   "start_url": "/",
   "display": "standalone",
@@ -8,18 +8,18 @@
   "theme_color": "#FAFAFA",
   "icons": [
     {
-      "src": "/logo-icon.svg",
+      "src": "/cojoin.svg",
       "sizes": "any",
       "type": "image/svg+xml"
     },
     {
-      "src": "/icon-192.png",
+      "src": "/cojoin-icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icon-512.png",
+      "src": "/cojoin-icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"

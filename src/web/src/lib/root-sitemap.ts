@@ -6,7 +6,7 @@ import { stepGuides } from "./step-guides";
 import { useCases } from "./usecases";
 import { TEMPLATES } from "@/lib/templates";
 
-const SITE_URL = "https://teams.ameyacloud.workers.dev";
+const SITE_URL = "https://cojoin.app";
 
 export function buildRootSitemap(manifest: BlogDiscoveryManifestV1 | null): MetadataRoute.Sitemap {
 	const templateEntries: MetadataRoute.Sitemap = TEMPLATES.map((template) => ({

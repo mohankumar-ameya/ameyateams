@@ -68,7 +68,7 @@ export function OnboardingStatusDialog({
               {status === "success" ? <span>Your</span> : <span>Building your</span>}
               <span className="inline-flex items-center gap-2 whitespace-nowrap">
                 <Image
-                  src="/icon-192.png"
+                  src="/cojoin-icon-192.png"
                   alt=""
                   aria-hidden
                   width={20}

@@ -22,7 +22,7 @@ export function buildPublicPageMetadata({
     alternates: { canonical: url, ...(alternateTypes && { types: alternateTypes }) },
     openGraph: {
       type: "website",
-      siteName: "AmeyaTeams",
+      siteName: "cojoin.app",
       title,
       description,
       url,

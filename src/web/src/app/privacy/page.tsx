@@ -5,7 +5,7 @@ import {
 } from "@/components/privacy/privacy-policy-content"
 
 export const metadata = buildPublicPageMetadata({
-  title: `${PRIVACY_POLICY.title} — AmeyaTeams`,
+  title: `${PRIVACY_POLICY.title} — cojoin.app`,
   description: "Read how AmeyaTeams collects, uses, stores, and protects personal information, including account data, cookies, analytics choices, and your privacy rights.",
   path: "/privacy",
 })

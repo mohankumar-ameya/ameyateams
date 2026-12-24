@@ -410,10 +410,10 @@ export function MessageShareDialog({ m, open, onClose }: {
               <span
                 data-share-brand
                 data-share-brand-font="caveat"
-                className="text-sm font-semibold tracking-tight text-muted-foreground"
+                className="text-sm font-semibold tracking-tight"
                 style={{ fontFamily: "var(--font-brand)" }}
               >
-                AmeyaTeams
+                <span className="text-brand-cojoin-navy">cojoin</span><span className="text-brand-cojoin-emerald">.app</span>
               </span>
             </div>
               </div>

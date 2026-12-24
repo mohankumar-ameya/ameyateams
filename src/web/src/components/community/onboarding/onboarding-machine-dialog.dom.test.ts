@@ -216,7 +216,7 @@ describe("OnboardingMachineDialog", () => {
     const view = render(React.createElement(OnboardingMachineDialog, props()))
     fireEvent.click(view.getByTestId(tid.onboardingJoinSupport))
     await act(async () => { await vi.advanceTimersByTimeAsync(0) })
-    expect(view.getByRole("alert", { hidden: true })).toHaveTextContent("Couldn’t join AmeyaTeams Support")
+    expect(view.getByRole("alert", { hidden: true })).toHaveTextContent("Couldn’t join cojoin.app Support")
     expect(view.getByTestId(tid.onboardingJoinSupport)).toBeEnabled()
     fireEvent.click(view.getByTestId(tid.onboardingJoinSupport))
     await act(async () => { await vi.advanceTimersByTimeAsync(0) })

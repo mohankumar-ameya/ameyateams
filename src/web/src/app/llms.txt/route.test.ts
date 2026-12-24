@@ -32,7 +32,7 @@ describe("GET /llms.txt", () => {
     );
     expect(body).toContain("# AmeyaTeams");
 		expect(body).toContain(
-			"[Why We Built AmeyaTeams](https://teams.ameyacloud.workers.dev/blog/why-we-built-alook)"
+			"[Why We Built AmeyaTeams](https://cojoin.app/blog/why-we-built-alook)"
 		);
 		expect(getBlogDiscoveryManifest).toHaveBeenCalledOnce();
 	});

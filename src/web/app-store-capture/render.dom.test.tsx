@@ -116,8 +116,8 @@ describe("App Store capture document and poster entry", () => {
     const document = documentFor(<Artwork kind="play-feature" story={1} large={false} />)
     const canvas = document.querySelector<HTMLElement>("#capture-poster")!
     expect([canvas.style.width, canvas.style.height]).toEqual(["1024px", "500px"])
-    expect(document.querySelector('img[alt="AmeyaTeams"]')?.getAttribute("src")).toBe("/logo-icon.svg")
-    expect(document.querySelector('button[aria-label="Toggle theme"]')?.textContent).toBe("AmeyaTeams")
+    expect(document.querySelector('img[alt="cojoin.app"]')?.getAttribute("src")).toBe("/cojoin.svg")
+    expect(document.querySelector('img[alt="cojoin.app"]')?.parentElement?.textContent).toBe("cojoin.app")
     expect(document.querySelectorAll(".play-face")).toHaveLength(5)
     expect(document.querySelector("iframe, .phone, .device")).toBeNull()
   })

@@ -26,6 +26,7 @@ import { SignInTermsNotice } from "./sign-in-terms"
 import { SignInMobileTypewriter } from "./sign-in-mobile-typewriter"
 import { GradientBackground } from "@/components/gradient-background"
 import { Logo } from "@/components/logo"
+import { CojoinWordmark } from "@/components/brand/cojoin-wordmark"
 import { LandingShellMotion } from "@/components/home/landing-shell-motion"
 import {
   sceneDurationMs,
@@ -399,21 +400,19 @@ function SignInForm({
                   ) : null}
 
                   <h1
-                    aria-label="Welcome to AmeyaTeams"
+                    aria-label="Welcome to cojoin.app"
                     className="mb-0 flex w-full items-center justify-start gap-2 text-left text-2xl leading-[1.25] font-semibold tracking-[-0.01em] whitespace-nowrap sm:mb-4 [@media(min-height:740px)]:mb-4"
                   >
                     <span>Welcome to</span>
                     <Image
-                      src="/logo-icon.svg"
+                      src="/cojoin.svg"
                       alt=""
                       width={24}
                       height={24}
                       priority
                       className="size-5.5 shrink-0 sm:size-6"
                     />
-                    <span className="text-2xl leading-none font-semibold tracking-[-0.01em]">
-                      AmeyaTeams
-                    </span>
+                    <CojoinWordmark className="text-2xl leading-none" />
                   </h1>
 
                   <SocialSignIn

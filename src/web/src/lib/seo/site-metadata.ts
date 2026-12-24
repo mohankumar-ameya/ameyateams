@@ -2,8 +2,8 @@ import type { Metadata, Viewport } from "next";
 import { BRAND_DESCRIPTION, BRAND_SLOGAN, BRAND_TITLE } from "@/lib/brand-copy";
 import { ALOOK_ORGANIZATION } from "@/lib/seo/entities";
 
-export const SITE_URL = "https://teams.ameyacloud.workers.dev";
-export const SITE_OG_IMAGE_URL = "/social/readme-card-5bd18df22853.png";
+export const SITE_URL = "https://cojoin.app";
+export const SITE_OG_IMAGE_URL = "/social/cojoin-og-card-a60abe86d691.png";
 export const SITE_OG_IMAGE = {
 	url: SITE_OG_IMAGE_URL,
 	width: 1200,
@@ -20,7 +20,7 @@ export const siteViewport: Viewport = {
 	interactiveWidget: "resizes-visual",
 	themeColor: [
 		{ media: "(prefers-color-scheme: light)", color: "#ffffff" },
-		{ media: "(prefers-color-scheme: dark)", color: "#100d0a" },
+		{ media: "(prefers-color-scheme: dark)", color: "#ffffff" },
 	],
 };
 
@@ -28,16 +28,16 @@ export const siteMetadata: Metadata = {
 	metadataBase: new URL(SITE_URL),
 	title: {
 		default: BRAND_TITLE,
-		template: "%s — AmeyaTeams",
+		template: "%s — cojoin.app",
 	},
 	description: BRAND_DESCRIPTION,
 	icons: {
 		icon: [{ url: "/favicon.ico", type: "image/x-icon" }],
-		apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+		apple: [{ url: "/cojoin-apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
 	},
 	openGraph: {
 		type: "website",
-		siteName: "AmeyaTeams",
+		siteName: "cojoin.app",
 		title: BRAND_TITLE,
 		description: BRAND_DESCRIPTION,
 		url: SITE_URL,
@@ -61,7 +61,7 @@ export const siteStructuredData = [
 	{
 		"@context": "https://schema.org",
 		"@type": "WebApplication",
-		name: "AmeyaTeams",
+		name: "cojoin.app",
 		url: SITE_URL,
 		description: BRAND_DESCRIPTION,
 		applicationCategory: "DeveloperApplication",

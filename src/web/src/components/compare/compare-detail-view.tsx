@@ -109,7 +109,7 @@ export function CompareDetailView({ page }: { page: ComparisonPage }) {
           <Card className={styles.vsStage} aria-label={`Architecture snapshot comparing AmeyaTeams and ${page.competitorName}`}>
             <div className={styles.vsHeader}>
               <span className={styles.vsBrandPair}>
-                <Image src="/logo-icon.svg" alt="" width={24} height={24} />
+                <Image src="/cojoin.svg" alt="" width={24} height={24} />
                 <span>AmeyaTeams</span>
               </span>
               <span className={styles.vsBadge}>VS</span>
@@ -222,7 +222,7 @@ export function CompareDetailView({ page }: { page: ComparisonPage }) {
                       <th scope="col">Decision factor</th>
                       <th scope="col" className={styles.alookCol}>
                         <span className={styles.alookColHeader}>
-                          <Image src="/logo-icon.svg" alt="" width={16} height={16} />
+                          <Image src="/cojoin.svg" alt="" width={16} height={16} />
                           <span>AmeyaTeams</span>
                         </span>
                       </th>

@@ -635,7 +635,7 @@
   overflow: visible;
   place-items: center;
   background:
-    url("/alook.svg") center / 50px 50px no-repeat,
+    url("/cojoin.svg") center / 50px 50px no-repeat,
     linear-gradient(
       180deg,
       color-mix(in oklab, var(--house-ink) 7%, transparent),

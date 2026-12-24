@@ -15,7 +15,7 @@ const FOOTER_ACCENT = "Team and Friends"
 function Brand({ zone }: { zone: PublicZone }) {
   return (
     <ZoneLink href="/" zone={zone} className={styles.brand} aria-label="AmeyaTeams home">
-      <Image src="/logo-icon.svg" alt="" width={28} height={28} priority />
+      <Image src="/cojoin.svg" alt="" width={28} height={28} priority />
       <span>AmeyaTeams</span>
     </ZoneLink>
   )

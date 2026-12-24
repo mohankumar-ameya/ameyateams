@@ -10,25 +10,12 @@ import { HeroSection } from "./hero-section";
 
 afterEach(() => { vi.unstubAllGlobals(); vi.restoreAllMocks(); });
 
-it("reveals the home-logo faces over the combined hero brand and restores them on leave", () => {
-  vi.stubGlobal("matchMedia", (query: string) => ({
-    matches: query.includes("prefers-reduced-motion"),
-    addEventListener: vi.fn(),
-    removeEventListener: vi.fn(),
-  }));
+it("renders the static cojoin mark inside the combined hero brand link", () => {
   render(<HeroSection isLoggedIn={false} showCommunityLinks={false} />);
   const brand = screen.getByRole("link", { name: "AmeyaTeams home" });
-  const logo = screen.getByRole("img", { name: "AmeyaTeams" });
+  const logo = screen.getByRole("img", { name: "cojoin.app" });
   expect(logo.parentElement).toBe(brand);
-  expect(brand.textContent).toBe("AmeyaTeams");
-  fireEvent.pointerEnter(brand);
-  expect(logo.getAttribute("data-state")).toBe("reveal");
-  fireEvent.pointerLeave(brand);
-  expect(logo.getAttribute("data-state")).toBe("default");
-  fireEvent.focus(brand);
-  expect(logo.getAttribute("data-state")).toBe("reveal");
 });
-
 
 it("signals hero readiness after only its own images settle", () => {
   vi.spyOn(HTMLImageElement.prototype, "complete", "get").mockReturnValue(false);

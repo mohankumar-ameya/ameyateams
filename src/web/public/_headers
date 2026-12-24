@@ -25,6 +25,21 @@
 /icon-512.png
   Cache-Control: public, max-age=300, must-revalidate
 
+/cojoin.svg
+  Cache-Control: public, max-age=300, must-revalidate
+
+/cojoin-apple-touch-icon.png
+  Cache-Control: public, max-age=300, must-revalidate
+
+/cojoin-icon-192.png
+  Cache-Control: public, max-age=300, must-revalidate
+
+/cojoin-icon-512.png
+  Cache-Control: public, max-age=300, must-revalidate
+
+/cojoin-icon-1024.png
+  Cache-Control: public, max-age=300, must-revalidate
+
 /favicon.ico
   Cache-Control: public, max-age=300, must-revalidate
 
@@ -37,7 +52,7 @@
 /fonts/jgs5/jgs5.ttf
   Cache-Control: public, max-age=300, must-revalidate
 
-/social/readme-card-5bd18df22853.png
+/social/cojoin-og-card-a60abe86d691.png
   Cache-Control: public, max-age=300, must-revalidate
 
 /community-shell/*

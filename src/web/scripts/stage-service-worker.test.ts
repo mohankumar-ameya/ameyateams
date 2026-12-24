@@ -82,11 +82,11 @@ describe("complete build shell and worker staging", () => {
       "public/manifest.json",
       "public/fonts/jgs5/jgs5.ttf",
       "public/contact/gus-photo.jpeg",
-      "public/alook.svg",
+      "public/cojoin.svg",
       "public/official-server-badge-flat.svg",
-      "public/apple-touch-icon.png",
-      "public/icon-192.png",
-      "public/icon-512.png",
+      "public/cojoin-apple-touch-icon.png",
+      "public/cojoin-icon-192.png",
+      "public/cojoin-icon-512.png",
     ]
     const publicEntries = urls.map((url, i) => ({ url, revision: `public-${i}`, size: i + 1 }))
     const excluded = [

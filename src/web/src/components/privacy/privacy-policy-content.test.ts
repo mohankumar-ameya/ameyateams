@@ -53,8 +53,8 @@ describe("shared Privacy policy", () => {
     expect(publicPage).toContain("PRIVACY_POLICY.title")
     expect(metadata.openGraph).toMatchObject({
       type: "website",
-      url: "https://teams.ameyacloud.workers.dev/privacy",
-      title: `${PRIVACY_POLICY.title} — AmeyaTeams`,
+      url: "https://cojoin.app/privacy",
+      title: `${PRIVACY_POLICY.title} — cojoin.app`,
       images: expect.any(Array),
     })
   })

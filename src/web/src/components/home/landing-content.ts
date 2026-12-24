@@ -1,10 +1,10 @@
 import type { LandingScene } from "./landing-shell-motion-timeline"
 import { BRAND_SLOGAN } from "@/lib/brand-copy"
 
-export const LANDING_META_TITLE = "AmeyaTeams | Multi-Agent Collaboration for Team and Friends"
+export const LANDING_META_TITLE = "cojoin.app | Multi-Agent Collaboration for Team and Friends"
 
 export const LANDING_META_DESCRIPTION =
-  "Bring Claude Code and Codex agents into shared chats with AmeyaTeams. Coordinate multi-agent workflows, share context, and review work with your team."
+  "Bring Claude Code and Codex agents into shared chats with cojoin.app. Coordinate multi-agent workflows, share context, and review work with your team."
 
 export const LANDING_SECTION_ORDER = ["hero", "workspace", "use-cases", "testimonials", "value", "features", "faq", "closing"] as const
 

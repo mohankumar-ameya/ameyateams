@@ -29,11 +29,11 @@ describe("alook-auth workerd runtime", () => {
     const body = await response.text();
     expect(response.status).toBe(200);
     expect(body).toContain("data-open-alook");
-    expect(body).toContain('data-state="default"');
+    expect(body).toContain('<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 -60 520 520">');
     expect(body).toContain('class="avatar-field" aria-hidden="true"');
     expect(body.match(/class="avatar avatar-\d"/g)).toHaveLength(7);
     expect(body).toContain('font-family: "DM Sans", ui-sans-serif');
-    expect(body).toContain('font-family: "Caveat", cursive; font-size: 30px; font-weight: 700;');
+    expect(body).toContain('font-family: "DM Sans", system-ui, sans-serif; font-size: 30px; font-weight: 500;');
     expect(body.match(/data:font\/woff2;base64,/g)).toHaveLength(2);
     expect(response.headers.get("Content-Security-Policy")?.split("; "))
       .toContain("font-src data:");
@@ -53,7 +53,7 @@ describe("alook-auth workerd runtime", () => {
     expect(response.status).toBe(200);
     expect(response.headers.get("Content-Security-Policy")?.split("; "))
       .toContain("script-src 'none'");
-    expect(body).toContain('data-state="default"');
+    expect(body).toContain('<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 -60 520 520">');
     expect(body).toContain('class="avatar-field" aria-hidden="true"');
     expect(body).toContain("This sign-in link is invalid.");
     expect(body).not.toContain("expired");

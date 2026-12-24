@@ -43,18 +43,18 @@ describe("buildRootLlmsTxt", () => {
       "Claude Code, Codex, Cursor, OpenCode, and Pi"
     );
     expect(text).toContain("https://github.com/alookai/alook");
-    expect(text).toContain("https://teams.ameyacloud.workers.dev/llms.txt");
+    expect(text).toContain("https://cojoin.app/llms.txt");
   });
 
   it("lists posts with absolute blog URLs, author, and date", () => {
     const text = buildRootLlmsTxt(sampleManifest);
 
     expect(text).toContain(
-      "[Why We Built AmeyaTeams](https://teams.ameyacloud.workers.dev/blog/why-we-built-alook)"
+      "[Why We Built AmeyaTeams](https://cojoin.app/blog/why-we-built-alook)"
     );
     expect(text).toContain("Gus, published May 15, 2026");
     expect(text).toContain(
-      "[How to Build an AI Agent Team](https://teams.ameyacloud.workers.dev/blog/ai-agent-team)"
+      "[How to Build an AI Agent Team](https://cojoin.app/blog/ai-agent-team)"
     );
     expect(text).toContain("AmeyaTeams Team, published June 8, 2026");
   });
@@ -89,7 +89,7 @@ describe("buildRootLlmsTxt", () => {
     const text = buildRootLlmsTxt(null);
 
     expect(text).not.toContain("## Blog posts");
-    expect(text).not.toContain("https://teams.ameyacloud.workers.dev/blog");
-    expect(text).toContain("https://teams.ameyacloud.workers.dev/llms.txt");
+    expect(text).not.toContain("https://cojoin.app/blog");
+    expect(text).toContain("https://cojoin.app/llms.txt");
   });
 });

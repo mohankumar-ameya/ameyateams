@@ -8,10 +8,11 @@
   ],
   "summary": {
     "server-output": 11,
-    "composition": 381,
+    "composition": 382,
     "environment": 14,
     "direct": 168,
-    "nonvisual": 32
+    "nonvisual": 32,
+    "pending": 12
   },
   "entries": [
     {
@@ -756,7 +757,7 @@
       "source": "src/web/src/app/agents/[slug]/page.tsx",
       "application": "Web",
       "candidates": [
-        "AgentDetailPage"
+        "Page"
       ],
       "kind": "composition",
       "examples": [
@@ -771,7 +772,7 @@
       "source": "src/web/src/app/agents/page.tsx",
       "application": "Web",
       "candidates": [
-        "AgentsPage"
+        "Page"
       ],
       "kind": "composition",
       "examples": [
@@ -938,7 +939,7 @@
       "source": "src/web/src/app/brand-visual/page.tsx",
       "application": "Web",
       "candidates": [
-        "BrandVisualPage"
+        "Page"
       ],
       "kind": "composition",
       "examples": [
@@ -1131,7 +1132,7 @@
       "source": "src/web/src/app/compare/[slug]/page.tsx",
       "application": "Web",
       "candidates": [
-        "CompareDetailPage"
+        "Page"
       ],
       "kind": "composition",
       "examples": [
@@ -1146,7 +1147,7 @@
       "source": "src/web/src/app/compare/page.tsx",
       "application": "Web",
       "candidates": [
-        "ComparePage"
+        "Page"
       ],
       "kind": "composition",
       "examples": [
@@ -1161,7 +1162,7 @@
       "source": "src/web/src/app/contact/page.tsx",
       "application": "Web",
       "candidates": [
-        "ContactPage"
+        "Page"
       ],
       "kind": "composition",
       "examples": [
@@ -1176,7 +1177,7 @@
       "source": "src/web/src/app/demo/page.tsx",
       "application": "Web",
       "candidates": [
-        "DemoPage"
+        "Page"
       ],
       "kind": "composition",
       "examples": [
@@ -1191,7 +1192,7 @@
       "source": "src/web/src/app/download/page.tsx",
       "application": "Web",
       "candidates": [
-        "DownloadPage"
+        "Page"
       ],
       "kind": "environment",
       "examples": [
@@ -1221,7 +1222,6 @@
       "source": "src/web/src/app/landing-legacy/page.tsx",
       "application": "Web",
       "candidates": [
-        "HomePage",
         "Page"
       ],
       "kind": "environment",
@@ -1272,7 +1272,7 @@
       "source": "src/web/src/app/onboarding-preview/page.tsx",
       "application": "Web",
       "candidates": [
-        "OnboardingPreviewPage"
+        "Page"
       ],
       "kind": "nonvisual",
       "examples": [
@@ -1287,7 +1287,7 @@
       "source": "src/web/src/app/pricing-concept/page.tsx",
       "application": "Web",
       "candidates": [
-        "PricingConceptPage"
+        "Page"
       ],
       "kind": "nonvisual",
       "examples": [
@@ -1302,7 +1302,7 @@
       "source": "src/web/src/app/pricing/page.tsx",
       "application": "Web",
       "candidates": [
-        "PricingPage"
+        "Page"
       ],
       "kind": "nonvisual",
       "examples": [
@@ -1422,7 +1422,7 @@
       "source": "src/web/src/app/templates/[id]/page.tsx",
       "application": "Web",
       "candidates": [
-        "TemplateDetailPage"
+        "Page"
       ],
       "kind": "composition",
       "examples": [
@@ -1500,7 +1500,7 @@
       "source": "src/web/src/app/templates/page.tsx",
       "application": "Web",
       "candidates": [
-        "TemplatesPage"
+        "Page"
       ],
       "kind": "composition",
       "examples": [
@@ -1808,6 +1808,21 @@
       "reason": "The authored story mounts the original visual component or its named product composition. Use the indicated region; branch rendering and interactions require separate runtime evidence."
     },
     {
+      "source": "src/web/src/components/brand/cojoin-wordmark.tsx",
+      "application": "Web",
+      "candidates": [
+        "CojoinWordmark"
+      ],
+      "kind": "composition",
+      "examples": [
+        {
+          "story": "web-foundations-brand-artwork--objects-and-marks",
+          "region": "Actual Logo wordmark rendered beside the mark"
+        }
+      ],
+      "reason": "The authored story mounts the original visual component or its named product composition. Use the indicated region; branch rendering and interactions require separate runtime evidence."
+    },
+    {
       "source": "src/web/src/components/brand/hand-accent.tsx",
       "application": "Web",
       "candidates": [
@@ -1982,6 +1997,17 @@
       "reason": "The indicated original component is mounted in this named product region. Its supported local inputs are examples; runtime rendering and interactions still need qualification."
     },
     {
+      "source": "src/web/src/components/community/bots/bot-busy-status.tsx",
+      "application": "Web",
+      "candidates": [
+        "BotBusyLabel",
+        "BotBusyStatus"
+      ],
+      "kind": "pending",
+      "examples": [],
+      "reason": "The isolated visual exposure still needs an explicit author mapping."
+    },
+    {
       "source": "src/web/src/components/community/bots/bot-card-view.tsx",
       "application": "Web",
       "candidates": [
@@ -1995,6 +2021,28 @@
         }
       ],
       "reason": "The existing AppComponents Bot list mounts BotListMachineGroup and its original BotCardView. Machine transport and bot commands remain outside the local appearance example."
+    },
+    {
+      "source": "src/web/src/components/community/bots/bot-context-bar.tsx",
+      "application": "Web",
+      "candidates": [
+        "BotContextBar",
+        "LiveBotContextBar"
+      ],
+      "kind": "pending",
+      "examples": [],
+      "reason": "The isolated visual exposure still needs an explicit author mapping."
+    },
+    {
+      "source": "src/web/src/components/community/bots/bot-details-dialog.tsx",
+      "application": "Web",
+      "candidates": [
+        "BotDetailsDialog",
+        "BotDetailsTabs"
+      ],
+      "kind": "pending",
+      "examples": [],
+      "reason": "The isolated visual exposure still needs an explicit author mapping."
     },
     {
       "source": "src/web/src/components/community/bots/bot-form-fields.tsx",
@@ -2097,6 +2145,17 @@
         }
       ],
       "reason": "The indicated original component is mounted in this named product region. Its supported local inputs are examples; runtime rendering and interactions still need qualification."
+    },
+    {
+      "source": "src/web/src/components/community/bots/bot-memory-panel.tsx",
+      "application": "Web",
+      "candidates": [
+        "BotMemoryPanel",
+        "CopyPathButton"
+      ],
+      "kind": "pending",
+      "examples": [],
+      "reason": "The isolated visual exposure still needs an explicit author mapping."
     },
     {
       "source": "src/web/src/components/community/bots/bot-pii-chat-action.tsx",
@@ -2229,7 +2288,9 @@
       "candidates": [
         "BotTokenUsageHeatmap",
         "UsageDayDetail",
-        "UsageHeatmapGrid"
+        "UsageHeatmapGrid",
+        "UsageModelBreakdown",
+        "UsageTimelineBars"
       ],
       "kind": "composition",
       "examples": [
@@ -2239,6 +2300,28 @@
         }
       ],
       "reason": "The indicated original component is mounted in this named product region. Its supported local inputs are examples; runtime rendering and interactions still need qualification."
+    },
+    {
+      "source": "src/web/src/components/community/bots/bot-usage-badge.tsx",
+      "application": "Web",
+      "candidates": [
+        "BotUsageBadge"
+      ],
+      "kind": "pending",
+      "examples": [],
+      "reason": "The isolated visual exposure still needs an explicit author mapping."
+    },
+    {
+      "source": "src/web/src/components/community/bots/bot-usage-panel.tsx",
+      "application": "Web",
+      "candidates": [
+        "BotUsagePanel",
+        "SessionTable",
+        "UsageTotals"
+      ],
+      "kind": "pending",
+      "examples": [],
+      "reason": "The isolated visual exposure still needs an explicit author mapping."
     },
     {
       "source": "src/web/src/components/community/bots/bot-webhooks-sheet.tsx",
@@ -3119,6 +3202,30 @@
       "reason": "The authored story mounts the original visual component or its named product composition. Use the indicated region; branch rendering and interactions require separate runtime evidence."
     },
     {
+      "source": "src/web/src/components/community/machines/machine-details.tsx",
+      "application": "Web",
+      "candidates": [
+        "MachineDetails"
+      ],
+      "kind": "pending",
+      "examples": [],
+      "reason": "The isolated visual exposure still needs an explicit author mapping."
+    },
+    {
+      "source": "src/web/src/components/community/machines/machine-identity.tsx",
+      "application": "Web",
+      "candidates": [
+        "MachineIdentityFields",
+        "MachineRenameDialog",
+        "MachineRenameForm",
+        "PairedFrom",
+        "PairedMachineIdentity"
+      ],
+      "kind": "pending",
+      "examples": [],
+      "reason": "The isolated visual exposure still needs an explicit author mapping."
+    },
+    {
       "source": "src/web/src/components/community/machines/machine-list.tsx",
       "application": "Web",
       "candidates": [
@@ -3365,6 +3472,19 @@
         }
       ],
       "reason": "The authored story mounts the original visual component or its named product composition. Use the indicated region; branch rendering and interactions require separate runtime evidence."
+    },
+    {
+      "source": "src/web/src/components/community/messages/bot-turn-footnote.tsx",
+      "application": "Web",
+      "candidates": [
+        "BotTurnFootnote",
+        "ChannelUsageToday",
+        "MessageUsageChannelContext",
+        "MessageUsageChannelProvider"
+      ],
+      "kind": "pending",
+      "examples": [],
+      "reason": "The isolated visual exposure still needs an explicit author mapping."
     },
     {
       "source": "src/web/src/components/community/messages/channel-ref-pill.tsx",
@@ -8954,6 +9074,16 @@
       "reason": "The authored story mounts the original visual component or its named product composition. Use the indicated region; branch rendering and interactions require separate runtime evidence."
     },
     {
+      "source": "src/web/src/components/ui/character-counter.tsx",
+      "application": "Web",
+      "candidates": [
+        "CharacterCounter"
+      ],
+      "kind": "pending",
+      "examples": [],
+      "reason": "The isolated visual exposure still needs an explicit author mapping."
+    },
+    {
       "source": "src/web/src/components/ui/checkbox.tsx",
       "application": "Web",
       "candidates": [
@@ -9107,6 +9237,16 @@
         }
       ],
       "reason": "The authored story mounts the original visual component or its named product composition. Use the indicated region; branch rendering and interactions require separate runtime evidence."
+    },
+    {
+      "source": "src/web/src/components/ui/input-with-counter.tsx",
+      "application": "Web",
+      "candidates": [
+        "InputWithCounter"
+      ],
+      "kind": "pending",
+      "examples": [],
+      "reason": "The isolated visual exposure still needs an explicit author mapping."
     },
     {
       "source": "src/web/src/components/ui/input.tsx",
@@ -9459,6 +9599,16 @@
         }
       ],
       "reason": "The authored story mounts the original visual component or its named product composition. Use the indicated region; branch rendering and interactions require separate runtime evidence."
+    },
+    {
+      "source": "src/web/src/components/ui/textarea-with-counter.tsx",
+      "application": "Web",
+      "candidates": [
+        "TextareaWithCounter"
+      ],
+      "kind": "pending",
+      "examples": [],
+      "reason": "The isolated visual exposure still needs an explicit author mapping."
     },
     {
       "source": "src/web/src/components/ui/textarea.tsx",

@@ -108,7 +108,7 @@ export function MarketingNav({
         data-testid={containerTestId}
       >
         <Link prefetch={prefetch} href={homeHref} aria-label="AmeyaTeams home" className="flex min-h-11 items-center gap-1">
-          <Image src="/logo-icon.svg" alt="AmeyaTeams" width={22} height={22} />
+          <Image src="/cojoin.svg" alt="AmeyaTeams" width={22} height={22} />
           <span
             className="text-lg tracking-tight"
             style={{

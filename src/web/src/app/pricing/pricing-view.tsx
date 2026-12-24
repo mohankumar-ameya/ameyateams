@@ -49,7 +49,7 @@ export function PricingDetails({ controller: c }: { controller: PricingControlle
       <article className={`${styles.plan} ${styles.freePlan}`}>
         <Image
           className={styles.ghostMark}
-          src="/logo-icon.svg"
+          src="/cojoin.svg"
           alt=""
           width={280}
           height={280}

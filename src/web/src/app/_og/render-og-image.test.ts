@@ -30,9 +30,9 @@ vi.mock("next/headers", () => ({
   headers: mockHeaders,
 }))
 
-const LOGO_ASSET_URL = "https://assets.local/icon-192.png"
+const LOGO_ASSET_URL = "https://assets.local/cojoin-icon-192.png"
 const FONT_ASSET_URL = "https://assets.local/fonts/dm-sans-600.ttf"
-const officialLogo = readFileSync(new URL("../../../public/icon-192.png", import.meta.url))
+const officialLogo = readFileSync(new URL("../../../public/cojoin-icon-192.png", import.meta.url))
 const officialFont = readFileSync(new URL("../../../public/fonts/dm-sans-600.ttf", import.meta.url))
 
 beforeEach(() => {
@@ -318,11 +318,8 @@ describe("OG image", () => {
     expect([decoded.width, decoded.height]).toEqual([1200, 630])
 
     const brandColors = [
-      [254, 67, 101],
-      [138, 90, 158],
-      [69, 173, 168],
-      [106, 140, 175],
-      [255, 153, 21],
+      [12, 118, 104],
+      [20, 45, 70],
     ]
     const hits = brandColors.map(() => 0)
     for (let y = 70; y < 330; y += 1) {
@@ -341,7 +338,7 @@ describe("OG image", () => {
     }
 
     for (const count of hits) expect(count).toBeGreaterThan(20)
-    expect(hits.reduce((sum, count) => sum + count, 0)).toBeGreaterThan(4_000)
+    expect(hits.reduce((sum, count) => sum + count, 0)).toBeGreaterThan(3_000)
   })
 
   it("lets Satori clamp text titles to two contained lines with a visible ellipsis", async () => {
@@ -405,7 +402,7 @@ describe("OG image", () => {
         minY: 440,
         maxY: 560,
       })
-      const logoBounds = colorBounds(decoded, [255, 153, 21], {
+      const logoBounds = colorBounds(decoded, [12, 118, 104], {
         minX: 70,
         maxX: 210,
         minY: 80,

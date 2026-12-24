@@ -4,7 +4,7 @@ import {
   renderOgImage,
 } from "@/app/_og/render-og-image";
 
-export const alt = "AI Company Templates — AmeyaTeams";
+export const alt = "AI Company Templates — cojoin.app";
 export const size = OG_IMAGE_SIZE;
 export const contentType = OG_IMAGE_CONTENT_TYPE;
 

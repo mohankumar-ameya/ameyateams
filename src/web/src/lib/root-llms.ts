@@ -1,7 +1,7 @@
 import { BRAND_SLOGAN } from "@/lib/brand-copy";
 import type { BlogDiscoveryManifestV1, BlogDiscoveryPostV1 } from "@/lib/blog-discovery-manifest";
 
-export const LLMS_TXT_SITE_URL = "https://teams.ameyacloud.workers.dev";
+export const LLMS_TXT_SITE_URL = "https://cojoin.app";
 
 function formatPostDate(date: string): string {
   return new Date(date).toLocaleDateString("en-US", {

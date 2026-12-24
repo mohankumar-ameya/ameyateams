@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import { CojoinWordmark } from "@/components/brand/cojoin-wordmark";
 import { BRAND_SLOGAN } from "@/lib/brand-copy";
 import { GithubOutboundLink } from "@/components/github-outbound-link";
 
@@ -70,13 +71,8 @@ export function PublicLayout({
           ) : (
             <div className="flex items-center gap-2">
               <ZoneLink href="/" zone={zone} className="flex items-center gap-1">
-                <Image src="/logo-icon.svg" alt="AmeyaTeams" width={22} height={22} />
-                <span
-                  className="text-lg tracking-tight font-bold"
-                  style={{ fontFamily: "var(--font-brand)" }}
-                >
-                  AmeyaTeams
-                </span>
+                <Image src="/cojoin.svg" alt="cojoin.app" width={22} height={22} />
+                <CojoinWordmark className="text-lg" />
               </ZoneLink>
               {breadcrumb && (
                 <>
@@ -116,13 +112,8 @@ export function PublicLayout({
           <div className={`mx-auto flex ${maxWClass} flex-col items-center justify-between gap-6 sm:flex-row`}>
             <div className="flex items-center gap-4">
               <ZoneLink href="/" zone={zone} className="flex items-center gap-1">
-                <Image src="/logo-icon.svg" alt="AmeyaTeams" width={20} height={20} />
-                <span
-                  className="text-lg tracking-tight font-bold"
-                  style={{ fontFamily: "var(--font-brand)" }}
-                >
-                  AmeyaTeams
-                </span>
+                <Image src="/cojoin.svg" alt="cojoin.app" width={20} height={20} />
+                <CojoinWordmark className="text-lg" />
               </ZoneLink>
               <span className="text-[10px] uppercase tracking-[0.2em] font-mono text-muted-foreground">
                 {BRAND_SLOGAN}

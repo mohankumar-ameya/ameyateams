@@ -65,7 +65,7 @@ describe("public worker activation", () => {
     const listeners = vi.spyOn(Serwist.prototype, "addEventListeners")
     const location = new URL("https://example.test/sw.js")
     vi.stubGlobal("location", location)
-    vi.stubGlobal("self", { skipWaiting: vi.fn(async () => undefined), location, __SW_MANIFEST: [{ url: shellUrl, revision: "fixture-shell" }, { url: "/icon-192.png", revision: "fixture" }, { url: "/favicon.ico", revision: "fixture-favicon" }, { url: "/_next/static/chunks/example.js", revision: "fixture-code" }], registration: { scope: `${location.origin}/` }, addEventListener: vi.fn() })
+    vi.stubGlobal("self", { skipWaiting: vi.fn(async () => undefined), location, __SW_MANIFEST: [{ url: shellUrl, revision: "fixture-shell" }, { url: "/cojoin-icon-192.png", revision: "fixture" }, { url: "/favicon.ico", revision: "fixture-favicon" }, { url: "/_next/static/chunks/example.js", revision: "fixture-code" }], registration: { scope: `${location.origin}/` }, addEventListener: vi.fn() })
     await import("./sw")
     const serwist = listeners.mock.contexts[0]
     if (!(serwist instanceof Serwist)) throw new Error("Missing actual Serwist instance")
@@ -92,7 +92,7 @@ describe("public worker activation", () => {
       expect(match(path, { headers: { Authorization: "fixture" } }), path).toBeUndefined()
       expect(match(`${path}?_rsc=fixture`), path).toBeUndefined()
     }
-    expect(match("/icon-192.png")).toBe(serwist.precacheStrategy)
+    expect(match("/cojoin-icon-192.png")).toBe(serwist.precacheStrategy)
     for (const path of ["/favicon.ico?favicon.227o87hfvs4zs.ico", "/favicon.ico?favicon.abc123.ico"]) {
       const result = matched(path)
       expect(result.route?.handler, path).toBe(serwist.precacheStrategy)
@@ -108,7 +108,7 @@ describe("public worker activation", () => {
     }
     expect(match(shellUrl)).toBeDefined()
     expect(match(shellUrl, { headers: { Cookie: "fixture" } })).toBeUndefined()
-    expect(match("/icon-192.png", { headers: { Cookie: "fixture" } })).toBeUndefined()
+    expect(match("/cojoin-icon-192.png", { headers: { Cookie: "fixture" } })).toBeUndefined()
     for (const path of ["/api/auth/get-session", "/blog", "/blog/example-article", "/c/me", "https://other.test/blog/example-article/hero.webp"]) expect(match(path), path).toBeUndefined()
   })
   it.each(["public", "changed-shell", "private-asset"] as const)("installs only validated public shell and asset bytes: %s", async (scenario) => {
@@ -137,7 +137,7 @@ describe("public worker activation", () => {
     vi.stubGlobal("location", location)
     vi.stubGlobal("caches", storage)
     vi.stubGlobal("self", { skipWaiting: vi.fn(async () => undefined), location, caches: storage, registration: { scope: `${location.origin}/` }, addEventListener: vi.fn(),
-      __SW_MANIFEST: [{ url: path, revision: null }, { url: "/icon-192.png", revision: "fixture" }] })
+      __SW_MANIFEST: [{ url: path, revision: null }, { url: "/cojoin-icon-192.png", revision: "fixture" }] })
     const network = vi.fn<typeof fetch>(async input => {
       const shell = new URL(urlOf(input)).pathname === path
       return new Response(shell ? scenario === "changed-shell" ? `${html}<script>globalThis.syntheticAnalytics=true</script>` : html : "Public icon", {
@@ -157,11 +157,11 @@ describe("public worker activation", () => {
       expect(results.every(result => result.status === "fulfilled")).toBe(true)
       expect(stored.size).toBe(2)
       expect(await stored.get(new URL(path, location).href)?.clone().text()).toBe(html)
-      const iconKey = serwist.getPrecacheKeyForUrl(new URL("/icon-192.png", location).href)!
+      const iconKey = serwist.getPrecacheKeyForUrl(new URL("/cojoin-icon-192.png", location).href)!
       expect(await stored.get(iconKey)?.clone().text()).toBe("Public icon")
     } else {
       expect(results.some(result => result.status === "rejected")).toBe(true)
-      const rejectedPath = scenario === "changed-shell" ? path : "/icon-192.png"
+      const rejectedPath = scenario === "changed-shell" ? path : "/cojoin-icon-192.png"
       const rejectedUrl = new URL(rejectedPath, location).href
       const key = serwist.getPrecacheKeyForUrl(rejectedUrl)!
       expect(stored.has(key)).toBe(false)

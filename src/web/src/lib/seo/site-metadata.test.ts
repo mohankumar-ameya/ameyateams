@@ -10,10 +10,10 @@ import {
 
 describe("canonical site metadata", () => {
   it("keeps the shared main and Blog shell defaults in one contract", () => {
-    expect(SITE_URL).toBe("https://teams.ameyacloud.workers.dev")
-    expect(SITE_OG_IMAGE_URL).toMatch(/^\/social\/readme-card-[a-f0-9]{12}\.png$/)
+    expect(SITE_URL).toBe("https://cojoin.app")
+    expect(SITE_OG_IMAGE_URL).toMatch(/^\/social\/cojoin-og-card-[a-f0-9]{12}\.png$/)
     expect(siteMetadata.metadataBase).toEqual(new URL(SITE_URL))
-    expect(siteMetadata.title).toMatchObject({ default: BRAND_TITLE, template: "%s — AmeyaTeams" })
+    expect(siteMetadata.title).toMatchObject({ default: BRAND_TITLE, template: "%s — cojoin.app" })
     expect(siteMetadata.description).toBe(BRAND_DESCRIPTION)
     expect(siteMetadata.alternates).toMatchObject({
       canonical: SITE_URL,

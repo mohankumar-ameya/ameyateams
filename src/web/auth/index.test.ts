@@ -1,4 +1,4 @@
-import rawContractInput0 from "../public/alook.svg?raw"
+import rawContractInput0 from "../public/cojoin.svg?raw"
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
@@ -69,7 +69,7 @@ describe("alook-auth Worker", () => {
     expect(response.headers.get("Content-Type")).toBe("text/html; charset=utf-8");
     expectPrivate(response);
     expect(body).toContain("data-open-alook");
-    expect(body).toContain("Open Alook");
+    expect(body).toContain("Open cojoin.app");
     expect(body).not.toContain(ATTEMPT);
     expect(body).not.toContain(CODE);
     expect(body).not.toContain("access_denied");
@@ -84,7 +84,7 @@ describe("alook-auth Worker", () => {
       .toContain("script-src 'sha256-5yRFm/Mu9yL952eR8mqLHHTJZnHDNb5SC5aES535aMk='");
   });
 
-  it("reuses canonical Alook branding and disables ambient motion on request", async () => {
+  it("reuses canonical cojoin.app branding and disables ambient motion on request", async () => {
     const response = await fetch(`${AUTH_WORKER_RETURN_PATH}?attempt=${ATTEMPT}&code=${CODE}`);
     const body = await response.text();
     const csp = response.headers.get("Content-Security-Policy")!;
@@ -94,7 +94,7 @@ describe("alook-auth Worker", () => {
     expect(body).toContain(`src: url("data:font/woff2;base64,${CAVEAT_WOFF2}")`);
     expect(body.match(/data:font\/woff2;base64,/g)).toHaveLength(2);
     expect(body).toContain('font-family: "DM Sans", ui-sans-serif');
-    expect(body).toContain('font-family: "Caveat", cursive; font-size: 30px; font-weight: 700;');
+    expect(body).toContain('font-family: "DM Sans", system-ui, sans-serif; font-size: 30px; font-weight: 500;');
     expect(body).toContain("button {\n    width: 100%;");
     expect(body).toContain("font: inherit;");
     expect(csp.split("; ")).toContain("font-src data:");
@@ -128,7 +128,7 @@ describe("alook-auth Worker", () => {
       AUTH_RETURN_AVATAR_SEEDS.length,
     );
     expect(body).toContain('<h1 id="return-title">Sign-in unavailable</h1>');
-    expect(body).toContain("Close this page and return to Alook to try again.");
+    expect(body).toContain("Close this page and return to cojoin.app to try again.");
     expect(body).not.toMatch(
       /(?:href|src)\s*=|<(?:script|form|img|link|iframe|object|embed)\b|data-open-alook|http-equiv=["']?refresh/i,
     );

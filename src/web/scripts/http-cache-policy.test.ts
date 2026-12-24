@@ -42,7 +42,7 @@ describe("HTTP cache configuration", () => {
     ["public/_headers", "/fonts/jgs5/jgs5.ttf"],
     ["public/_headers", "/manifest.json"],
     ["public/_headers", "/favicon.ico"],
-    ["public/_headers", "/social/readme-card-5bd18df22853.png"],
+    ["public/_headers", "/social/cojoin-og-card-a60abe86d691.png"],
     ["blog/public/_headers", "/blog/article/hero.webp"],
     ["blog/public/_headers", "/blog/_generated/abcd1234-480.webp"],
     ["blog/public/_headers", "/usecases/ask-teammates-seo-bot/hero-20261117-comic.webp"],

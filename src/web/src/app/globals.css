@@ -87,6 +87,8 @@
   --color-status-offline: var(--status-offline);
   --color-destructive: var(--destructive);
   --color-warning: var(--warning);
+  --color-brand-cojoin-navy: var(--brand-cojoin-navy);
+  --color-brand-cojoin-emerald: var(--brand-cojoin-emerald);
   --color-approval-pass: var(--approval-pass);
   --color-accent-foreground: var(--accent-foreground);
   --color-accent: var(--accent);
@@ -488,6 +490,8 @@
 }
 
 :root {
+  --brand-cojoin-navy: #142D46;
+  --brand-cojoin-emerald: #0C7668;
   --inbox-unread: #F59E0B;
   --inbox-unread-foreground: #171313;
   --app-safe-area-top: env(safe-area-inset-top, 0px);
@@ -604,6 +608,8 @@
 }
 
 .dark {
+  --brand-cojoin-navy: #142D46;
+  --brand-cojoin-emerald: #0C7668;
   --app-startup-background: #0F172A;
   --surface-canvas: #0F172A;
   --surface-base: #1E293B;

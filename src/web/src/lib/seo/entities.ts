@@ -1,9 +1,9 @@
-export const ALOOK_ORGANIZATION_ID = "https://teams.ameyacloud.workers.dev/#organization";
+export const ALOOK_ORGANIZATION_ID = "https://cojoin.app/#organization";
 
 export const ALOOK_ORGANIZATION = {
   "@type": "Organization",
   "@id": ALOOK_ORGANIZATION_ID,
   name: "AmeyaTeams",
-  url: "https://teams.ameyacloud.workers.dev",
-  logo: "https://teams.ameyacloud.workers.dev/logo-icon.svg",
+  url: "https://cojoin.app",
+  logo: "https://cojoin.app/cojoin-icon-1024.png",
 } as const;

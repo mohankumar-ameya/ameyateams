@@ -1,11 +1,11 @@
 import type { Serwist } from "serwist"
 
 const publicAssets = new Set([
-  "/logo-icon.svg",
+  "/cojoin.svg",
   "/official-server-badge-flat.svg",
-  "/apple-touch-icon.png",
-  "/icon-192.png",
-  "/icon-512.png",
+  "/cojoin-apple-touch-icon.png",
+  "/cojoin-icon-192.png",
+  "/cojoin-icon-512.png",
   "/favicon.ico",
   "/manifest.json",
   "/contact/gus-photo.jpeg",
@@ -15,7 +15,7 @@ const publicAssets = new Set([
   "/landing/people/nina.webp",
   "/landing/people/priya.webp",
   "/landing/people/sam.webp",
-  "/social/readme-card-5bd18df22853.png",
+  "/social/cojoin-og-card-a60abe86d691.png",
 ])
 
 export const publicFaviconQueryParameter = /^favicon\.[a-z0-9]+\.ico$/

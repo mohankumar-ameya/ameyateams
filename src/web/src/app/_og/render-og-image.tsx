@@ -12,7 +12,7 @@ import {
 export const OG_IMAGE_SIZE = { width: 1200, height: 630 } as const;
 export const OG_IMAGE_CONTENT_TYPE = "image/png";
 
-const OG_LOGO_ASSET_URL = "https://assets.local/icon-192.png";
+const OG_LOGO_ASSET_URL = "https://assets.local/cojoin-icon-192.png";
 const OG_FONT_ASSET_URL = "https://assets.local/fonts/dm-sans-600.ttf";
 
 async function fetchOgAsset(assets: Fetcher, url: string): Promise<ArrayBuffer> {
@@ -153,7 +153,7 @@ export async function renderOgImage(rawTitle: string): Promise<ImageResponse> {
             alt=""
             style={{ borderRadius: 28, marginRight: 24 }}
           />
-          <span style={{ fontSize: 32, fontWeight: 600, color: "#3d3428" }}>teams.ameyacloud.workers.dev</span>
+          <span style={{ fontSize: 32, fontWeight: 600, color: "#3d3428" }}>cojoin.app</span>
         </div>
 
         <div

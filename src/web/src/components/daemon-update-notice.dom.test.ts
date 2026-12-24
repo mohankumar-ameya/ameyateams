@@ -152,7 +152,7 @@ describe("DaemonUpdateNotice", () => {
     expect(notice.data.closeLabel).toBe("Hide until the next Web update")
     expect(notice.data.bareIcon).toBe(true)
     expect(notice.data.icon.props).toMatchObject({
-      src: "/logo-icon.svg",
+      src: "/cojoin.svg",
       alt: "",
       width: 32,
       height: 32,

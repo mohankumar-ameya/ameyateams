@@ -1,7 +1,5 @@
-"use client";
-
-import { useTheme } from "next-themes";
 import Image from "next/image";
+import { CojoinWordmark } from "@/components/brand/cojoin-wordmark";
 import { cn } from "@/lib/utils";
 
 const sizes = {
@@ -19,36 +17,16 @@ export function Logo({
   iconOnly?: boolean;
 }) {
   const { icon, text } = sizes[size];
-  const { resolvedTheme, setTheme } = useTheme();
-
-  const toggle = () => {
-    setTheme(resolvedTheme === "dark" ? "light" : "dark");
-  };
 
   return (
-    <button
-      type="button"
-      onClick={toggle}
-      aria-label="Toggle theme"
-      className={cn(
-        "flex items-center gap-2 cursor-pointer select-none transition-opacity hover:opacity-70",
-        className
-      )}
-    >
+    <span className={cn("flex items-center gap-2 select-none", className)}>
       <Image
-        src="/logo-icon.svg"
-        alt="AmeyaTeams"
+        src="/cojoin.svg"
+        alt="cojoin.app"
         width={icon}
         height={icon}
       />
-      {!iconOnly && (
-        <span
-          className={cn(text, "font-semibold tracking-tight")}
-          style={{ fontFamily: "var(--font-brand)" }}
-        >
-          AmeyaTeams
-        </span>
-      )}
-    </button>
+      {!iconOnly && <CojoinWordmark className={text} />}
+    </span>
   );
 }
